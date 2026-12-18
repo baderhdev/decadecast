@@ -1,0 +1,8 @@
+# Raw data is downloaded by decadecast.data and is not redistributed here.
+data/
+
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/

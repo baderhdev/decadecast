@@ -1,0 +1,293 @@
+{
+  "data": {
+    "first_month": "1871-01",
+    "last_month": "2026-11",
+    "months": 1871,
+    "first_cape_month": "1881-06",
+    "dividends_carried_forward": 2
+  },
+  "forecasts": {
+    "equity": {
+      "Historical mean": {
+        "months": 1151,
+        "oos_r2": 0.0,
+        "oos_r2_low": 0.0,
+        "oos_r2_high": 0.0,
+        "mean_error": 0.0035150428614155148,
+        "rmse": 0.05181612660776427,
+        "correlation": -0.5903816779202913
+      },
+      "CAPE yield": {
+        "months": 1151,
+        "oos_r2": 0.2986957386231005,
+        "oos_r2_low": 0.01262366499727877,
+        "oos_r2_high": 0.4741872484346418,
+        "mean_error": 0.002080281405208963,
+        "rmse": 0.04339285090115114,
+        "correlation": 0.4909451252129959
+      },
+      "CAPE regression": {
+        "months": 1151,
+        "oos_r2": 0.02135049419212942,
+        "oos_r2_low": -0.6286660605605826,
+        "oos_r2_high": 0.4179771235776687,
+        "mean_error": 0.023008912062337572,
+        "rmse": 0.05125999220072993,
+        "correlation": 0.42333085387587543
+      },
+      "Ridge, 5 features": {
+        "months": 1151,
+        "oos_r2": -0.7952586409367266,
+        "oos_r2_low": -3.0525369112611727,
+        "oos_r2_high": 0.27881398932470774,
+        "mean_error": 0.03229986225877287,
+        "rmse": 0.06942700937635299,
+        "correlation": 0.11977920487906367
+      },
+      "Gradient boosting, 5 features": {
+        "months": 1151,
+        "oos_r2": -0.34231783305060826,
+        "oos_r2_low": -1.2819289371841311,
+        "oos_r2_high": 0.19863720216955155,
+        "mean_error": 0.026467020730666927,
+        "rmse": 0.06003335642862445,
+        "correlation": 0.24465205167600457
+      }
+    },
+    "bond": {
+      "Historical mean": {
+        "months": 1151,
+        "oos_r2": 0.0,
+        "oos_r2_low": 0.0,
+        "oos_r2_high": 0.0,
+        "mean_error": -0.006255297139638866,
+        "rmse": 0.03781380798536676,
+        "correlation": -0.4200748175140355
+      },
+      "Yield less past inflation": {
+        "months": 1151,
+        "oos_r2": -0.13636003853237533,
+        "oos_r2_low": -0.808704727662958,
+        "oos_r2_high": 0.28296293542326284,
+        "mean_error": 0.0022473195063023596,
+        "rmse": 0.040309590940990125,
+        "correlation": 0.055413259884529255
+      },
+      "Yield regression": {
+        "months": 1151,
+        "oos_r2": -0.8814350307137517,
+        "oos_r2_low": -2.4273668520429856,
+        "oos_r2_high": 0.18391870480023306,
+        "mean_error": -0.005382941386465458,
+        "rmse": 0.05186746559597522,
+        "correlation": -0.1901186659522024
+      }
+    }
+  },
+  "today": {
+    "equity": {
+      "Historical mean": {
+        "forecast": 0.06854804488066232,
+        "error_band_10_90": [
+          -0.07567672111255422,
+          0.06915239242034263
+        ]
+      },
+      "CAPE yield": {
+        "forecast": 0.025274427994940566,
+        "error_band_10_90": [
+          -0.0582179854456142,
+          0.05879583034456258
+        ]
+      },
+      "CAPE regression": {
+        "forecast": 0.006223690245884099,
+        "error_band_10_90": [
+          -0.04080997849857015,
+          0.07827194095139811
+        ]
+      },
+      "Ridge, 5 features": {
+        "forecast": 0.01916437147408065,
+        "error_band_10_90": [
+          -0.043781764072622825,
+          0.09849823646392239
+        ]
+      },
+      "Gradient boosting, 5 features": {
+        "forecast": -0.02258111549187996,
+        "error_band_10_90": [
+          -0.05821575007599124,
+          0.08978052892144797
+        ]
+      }
+    },
+    "bond": {
+      "Historical mean": {
+        "forecast": 0.023761488539975062,
+        "error_band_10_90": [
+          -0.05394381914775026,
+          0.038324505470276445
+        ]
+      },
+      "Yield less past inflation": {
+        "forecast": 0.015242027889123459,
+        "error_band_10_90": [
+          -0.054150376216166383,
+          0.04582709070088234
+        ]
+      },
+      "Yield regression": {
+        "forecast": 0.02280081789598379,
+        "error_band_10_90": [
+          -0.06478660368074066,
+          0.05916724093431319
+        ]
+      }
+    }
+  },
+  "by_period": {
+    "equity": {
+      "1921-01 to 1949-12": {
+        "CAPE yield": 0.3248095370056202,
+        "CAPE regression": -0.2170819481164008,
+        "Ridge, 5 features": -3.12316281209813,
+        "Gradient boosting, 5 features": -0.5471956205495674
+      },
+      "1950-01 to 1979-12": {
+        "CAPE yield": 0.38729130606153583,
+        "CAPE regression": 0.36779488234469815,
+        "Ridge, 5 features": 0.21414464737075933,
+        "Gradient boosting, 5 features": 0.2687286028206043
+      },
+      "1980-01 to 2016-11": {
+        "CAPE yield": 0.16361789683280736,
+        "CAPE regression": -0.2414900242932816,
+        "Ridge, 5 features": -0.2884152634690076,
+        "Gradient boosting, 5 features": -0.9739581948297504
+      }
+    },
+    "bond": {
+      "1921-01 to 1949-12": {
+        "Yield less past inflation": -0.5582173596797764,
+        "Yield regression": -0.7600846121799298
+      },
+      "1950-01 to 1979-12": {
+        "Yield less past inflation": -0.37489285419634966,
+        "Yield regression": -3.1947776088716306
+      },
+      "1980-01 to 2016-11": {
+        "Yield less past inflation": 0.4819159922540115,
+        "Yield regression": 0.3816158841685061
+      }
+    }
+  },
+  "nominal_bond_check": {
+    "correlation": 0.9553870802897655,
+    "mean_absolute_gap": 0.007644654337755969
+  },
+  "allocation": {
+    "60/40": {
+      "annual_return": 0.05093107489766605,
+      "annual_volatility": 0.09530122431445429,
+      "max_drawdown": -0.4171078420964277,
+      "worst_10y_annual_return": -0.038183759005401385
+    },
+    "CAPE yield": {
+      "annual_return": 0.05232016733859247,
+      "annual_volatility": 0.09152699220352095,
+      "max_drawdown": -0.37362132185654384,
+      "worst_10y_annual_return": -0.03412939336586815,
+      "average_equity_share": 0.5575877979078454,
+      "vs_60_40": {
+        "difference": 0.0013209003422919071,
+        "low": -0.002475888905519738,
+        "high": 0.004953956461577663
+      }
+    },
+    "CAPE regression": {
+      "annual_return": 0.05434632311940431,
+      "annual_volatility": 0.09875314715966992,
+      "max_drawdown": -0.40905790549195975,
+      "worst_10y_annual_return": -0.03316956605213719,
+      "average_equity_share": 0.5765246980775666,
+      "vs_60_40": {
+        "difference": 0.0032444667109968327,
+        "low": -0.0018505728718995061,
+        "high": 0.007983593006878151
+      }
+    },
+    "Ridge, 5 features": {
+      "annual_return": 0.055412060028549946,
+      "annual_volatility": 0.10717087301911159,
+      "max_drawdown": -0.518529530168766,
+      "worst_10y_annual_return": -0.030930233642627612,
+      "average_equity_share": 0.6175838647449298,
+      "vs_60_40": {
+        "difference": 0.004254759650991739,
+        "low": -0.000585984039386665,
+        "high": 0.008905725441284384
+      }
+    },
+    "Gradient boosting, 5 features": {
+      "annual_return": 0.05284983190768595,
+      "annual_volatility": 0.10219905692648777,
+      "max_drawdown": -0.5134016974680039,
+      "worst_10y_annual_return": -0.033188429478606424,
+      "average_equity_share": 0.5918813637730118,
+      "vs_60_40": {
+        "difference": 0.0018241039604886798,
+        "low": -0.005723802561396805,
+        "high": 0.008577694100944503
+      }
+    }
+  },
+  "saudi": {
+    "history": {
+      "TASI, 2013 to 2026": {
+        "first_month": "2013-02",
+        "last_month": "2026-09",
+        "months": 164,
+        "annual_return": 0.029218246572905872,
+        "low": -0.05946352411487061,
+        "high": 0.11808422761157909,
+        "saudi_inflation": 0.017964717474059144,
+        "inflation_years": "2012 to 2025",
+        "real_annual_return_approx": 0.011054930397559115,
+        "interval_width": 0.1775477517264497
+      },
+      "US stocks, same months": {
+        "first_month": "2013-02",
+        "last_month": "2026-09",
+        "months": 164,
+        "annual_return": 0.12790347769646346,
+        "low": 0.07257980806868478,
+        "high": 0.18205618366537624,
+        "interval_width": 0.10947637559669146
+      },
+      "US stocks, 1871 to 2026": {
+        "first_month": "1871-02",
+        "last_month": "2026-11",
+        "months": 1870,
+        "annual_return": 0.048748308849483946,
+        "low": 0.019463503533568655,
+        "high": 0.0780785850729228,
+        "interval_width": 0.058615081539354144
+      }
+    },
+    "oil_link": {
+      "months": 164,
+      "correlation": 0.36074241134398677,
+      "correlation_low": 0.18468173094800183,
+      "correlation_high": 0.48888573878272656,
+      "beta": 0.12758028222754733
+    },
+    "independent_decades": 1.3666666666666667
+  },
+  "current_inputs": {
+    "month": "2026-11",
+    "cape": 39.56568276046366,
+    "long_yield": 0.049699999999999994,
+    "inflation_10y": 0.03394064781037587
+  }
+}
